@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Judith R. Isaga - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#content">Skip to Content</a>
+    <header class="site-header">
+        <div class="container"> 
+            <h1 class="logo">Judith R. Isaga</h1>
+            <nav aria-label="Primary">
+                <ul class="nav">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li>
+                        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                            🌙
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main id="content">
+        <section class="hero" aria-labelledby="intro-title">
+            <div class="container">
+                <div class="hero-grid">
+                    <div>
+                        <h2 id="intro-title">Hi, I'm Judith! 👋🏻</h2>
+                        <p class="lead">I build simple, human-friendly web experiences.</p>
+                        <a class="btn" href="#projects">See my work.</a>
+                    </div>
+                    <figure class="profile">
+                        <img src="profile.png" alt="Portrait of Judith R. Isaga"/>
+                        <figcaption>Based in Butuan City, PH</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        
+        <section id="about" class="section editable-section" aria-labelledby="about-title">
+            <div class="container">
+                <h2 id="about-title">About</h2>
+                <p class="editable-content">
+                    I am a beginner web developer focused on clean, accessible interfaces. I enjoy CSS layout, semantic HTML, and learning by building.
+                </p>
+                <p class="editable-content">
+                    I'm currently exploring <strong>HTML/CSS</strong> fundamentals and crafting small projects. You can reach me on <a href="#contact">email</a> or see my code on <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                </p>
+                <div class="edit-button-container">
+                    <button class="edit-button" id="aboutEditBtn">Edit</button>
+                </div>
+            </div>
+        </section>
+        
+        <section id="projects" class="section" aria-labelledby="projects-title">
+            <div class="container">
+                <h2 id="projects-title">Projects</h2>
+                <div class="projects-grid">
+                    <article class="card">
+                        <div class="card-body">
+                            <h3>Landing Page</h3>
+                            <p>A simple landing page using only HTML and CSS.</p>
+                            <div class="project-links">
+                                <a class="btn btn-outline" href="landing-page.html" target="_blank">View Project</a>
+                                <a class="btn btn-outline" href="https://github.com/redspadee199x/ITE-18---Portfolio/blob/main/Portfolio/landing-page.html" target="_blank" rel="noopener">Source Code</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-body">
+                            <h3>Contact Page</h3>
+                            <p>A clean contact page with form styling.</p>
+                            <div class="project-links">
+                                <a class="btn btn-outline" href="contact-page.html" target="_blank">View Project</a>
+                                <a class="btn btn-outline" href="https://github.com/redspadee199x/ITE-18---Portfolio/blob/main/Portfolio/contact-page.html" target="_blank" rel="noopener">Source Code</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-body">
+                            <h3>Project C</h3>
+                            <p>A responsive portfolio layout with flexbox.</p>
+                            <div class="project-links">
+                                <a class="btn btn-outline" href="https://judithisaga.wixsite.com/luminousluxe" target="_blank" rel="noopener">View Project</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <section id="skills" class="section" aria-labelledby="skills-title">
+            <div class="container">
+                <h2 id="skills-title">Skills</h2>
+                <ul class="chips" role="list">
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>Responsive Design</li>
+                    <li>Git & GitHub</li>
+                    <li>Accessibility</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section id="contact" class="section" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 id="contact-title">Contact</h2>
+                <address>
+                    Email: <a href="mailto:judith.isaga@carsu.edu.ph">judith.isaga@carsu.edu.ph</a><br />
+                    Location: Libertad, Butuan City, Philippines
+                </address>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="site-footer">
+        <div class="container">
+            <p><span id="year">2025</span> Judith R. Isaga • Built with HTML and CSS</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
